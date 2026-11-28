@@ -257,7 +257,7 @@ You're in a major tech hub if you live close to one of these 3 areas:
 
 **What to do if you live in a major tech hub**
 
-- You should be spending about 60% of your search time [in meetups](#meetup-strategy), and the rest [doing email outreach](#email-strategy) and [LinkedIn outreach](#linkedin-strategy).
+- You should be spending about 60% of your search time [in meetups](#meetup-strategy), and the rest [doing email outreach](#email-strategy) and [LinkedIn outreach](#linkedin-networking).
 - It's very likely, but not guaranteed, that you'll be able to find a job close to where you live.
 
 ### 2) You live in a minor tech hub
@@ -277,7 +277,7 @@ For our purposes, there's a simple way to check:
 **What to do if you live in a minor tech hub**
 
 - You should spend as much of your search time as possible [in meetups](#meetup-strategy). Depending one the tech density in your city, this will range from 10% to 50% of your search time.
-- You should spend the rest of your search time [doing email outreach](#email-strategy) and [LinkedIn outreach](#linkedin-strategy).
+- You should spend the rest of your search time [doing email outreach](#email-strategy) and [LinkedIn outreach](#linkedin-networking).
 - You may be able to find a job close to where you live, but you should definitely be open to moving if you get an onsite offer elsewhere.
 
 ### 3) You live somewhere else
@@ -286,7 +286,7 @@ If you live somewhere that isn't either a major or minor tech hub, that means yo
 
 **What to do if you don't live in a tech hub**
 
-- You should spend all of your search time [doing email outreach](#email-strategy) and [LinkedIn outreach](#linkedin-strategy).
+- You should spend all of your search time [doing email outreach](#email-strategy) and [LinkedIn outreach](#linkedin-networking).
 - It may be difficult to find a job nearby given the opportunity set. Be open to relocation if possible, otherwise explore remote work.
 
 ## Meetup strategy
@@ -432,7 +432,7 @@ https://towardsdatascience.com/giving-some-tips-for-data-science-interviews-afte
 
 [SQLZoo](https://sqlzoo.net/)
 
-[HackerRank](https://www.hackerrank.com/domainsql/)
+[HackerRank](https://www.hackerrank.com/domains/sql)
 
 **Computer Science Whiteboarding**
 
